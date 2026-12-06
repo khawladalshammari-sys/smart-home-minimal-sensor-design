@@ -1,0 +1,1 @@
+# smart-home-minimal-sensor-design
